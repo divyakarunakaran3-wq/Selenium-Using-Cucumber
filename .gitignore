@@ -1,0 +1,30 @@
+# Maven
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# Java
+*.class
+*.log
+
+# TestNG
+test-output/
+
+# Cucumber Reports
+reports/
+cucumber-reports/
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Sensitive information
+.env
