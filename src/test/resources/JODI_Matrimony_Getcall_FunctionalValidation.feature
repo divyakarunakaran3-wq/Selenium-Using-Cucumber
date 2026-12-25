@@ -52,6 +52,7 @@ Examples:
 |baba|2345|
 
 @baba
+
 Scenario Outline: Search profiles when user click the search button
 
 Given user hit the JODI matrimony url
